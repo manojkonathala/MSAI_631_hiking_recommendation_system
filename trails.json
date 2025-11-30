@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "Sunny Ridge Loop",
+    "latitude": 39.7392,
+    "longitude": -104.9903,
+    "distance_km": 6.5,
+    "elevation_m": 250,
+    "difficulty": "moderate",
+    "duration_hours": 2.5,
+    "tags": [
+      "views",
+      "forest",
+      "loop"
+    ]
+  }
+]
